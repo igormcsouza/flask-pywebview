@@ -8,9 +8,9 @@ Typical usage example:
 
     curl -X GET -b cookies.txt http://host:port/
 """
+
 from flask import Flask, Blueprint, render_template
 from flask_login import login_required, current_user
-
 
 bp = Blueprint("main", __name__, url_prefix="/")
 

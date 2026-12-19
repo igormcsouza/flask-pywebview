@@ -11,7 +11,6 @@ uses db too.
 from flask import Flask
 from flask_sqlalchemy import SQLAlchemy
 
-
 db = SQLAlchemy()
 
 

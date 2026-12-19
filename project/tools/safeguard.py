@@ -6,13 +6,13 @@ decorators the application needs, so it won't need to import Flask_Login
 itself.
 
 """
+
 from typing import Union
 
 from flask import Flask
 from flask_login import LoginManager
 
 from project.tools.database.models import User
-
 
 login_manager = LoginManager()
 login_manager.login_view = "auth.login"

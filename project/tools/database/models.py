@@ -4,6 +4,7 @@ The user model is used to save the information of the user to be logged in on
 the application.
 
 """
+
 from flask_login import UserMixin
 
 from project.tools.database.base import db

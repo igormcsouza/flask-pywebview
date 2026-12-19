@@ -8,6 +8,7 @@ Typical usage example:
 
     app = create_app(env=development)
 """
+
 from typing import Type
 
 from flask import Flask

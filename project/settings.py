@@ -12,6 +12,7 @@ Typical usage example:
     # creation of the app
     app.config.from_object(TestConfig)
 """
+
 from datetime import timedelta
 from abc import ABC
 from typing import Type
