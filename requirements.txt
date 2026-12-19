@@ -3,5 +3,5 @@ Flask-Login==0.6.2
 Flask-SQLAlchemy==3.0.2
 pywebview[qt]==3.7.2
 gunicorn==20.1.0
-pyinstaller==5.7.0
+pyinstaller==6.22.3
 Werkzeug<3
