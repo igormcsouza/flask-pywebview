@@ -11,6 +11,7 @@ Typical usage example:
         http://host:port/login
     curl -X GET -b cookies.txt http://host:port/logout
 """
+
 from flask_login import login_user, login_required, logout_user
 from flask import (
     Flask,
@@ -25,7 +26,6 @@ from flask import (
 from werkzeug.security import check_password_hash
 
 from project.tools.database.models import User
-
 
 bp = Blueprint("auth", __name__, url_prefix="/auth")
 

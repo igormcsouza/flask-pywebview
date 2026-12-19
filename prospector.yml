@@ -1,3 +1,4 @@
+autodetect: false
 strictness: medium
 test-warnings: false
 doc-warnings: true

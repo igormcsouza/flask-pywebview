@@ -13,5 +13,6 @@ Typical usage example:
     # creation of the app
     database.init_app(app)
 """
+
 from project.tools.database.models import User
 from project.tools.database.base import init_app, db
